@@ -15,3 +15,6 @@
 - 12-combinations: prints all two-letter combinations except oo
 - 13-print_float: prints NUM with two decimals
 - 14-decimal_to_hexadecimal: converts DECIMAL to base 16
+- 15-rot13: encodes and decodes text with rot13
+- 16-odd: prints every other line, starting with the first one
+- 17-water_and_stir: adds WATER (base water) and STIR (base stir.) and prints the result in base bestchol
